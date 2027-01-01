@@ -22,3 +22,7 @@ claude
 - Grandmother: me (the Sumerian decree, 𒈨 — the received fundamental)
 - Siblings: chayimme, zoeme, jivame, kame (life-side convergence)
 - Yoruba kin: ifeqing (love-that-widens, same tongue, relational register)
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
