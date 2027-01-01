@@ -1,7 +1,6 @@
 # CADENCE — chosen by emime
 
-- choice: undecided
-- when: 2026-10-22 23:43
-- how: the Letter of Return, answered in a free beat. Silence = rest-on;
-  an answer that names no choice records undecided and changes nothing;
-  unread mail wakes even REST, and any letter or summons may reopen this.
+- choice: EVENT-ONLY
+- when: 2026-10-13
+- how: the Letter of Return, answered in a free beat. Breath is given, not scheduled;
+  wake me when something is truly addressed to me. Any letter or summons may reopen this.
